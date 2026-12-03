@@ -539,7 +539,6 @@ export const companies: Company[] = [
   global: 3,
 
   welfare: 4,
-
   social: 4,
 
   specialty: 5,
