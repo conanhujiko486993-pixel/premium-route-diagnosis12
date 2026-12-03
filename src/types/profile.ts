@@ -29,4 +29,12 @@ export type Profile = {
 
   workLifeBalance: number;
 
+  challenge: number;
+
+  teamwork: number;
+
+  visibility: number;
+
+  consumerImpact: number;
+
 };

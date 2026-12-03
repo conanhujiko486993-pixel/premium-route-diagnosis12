@@ -1,9 +1,6 @@
 type Props = {
-
   current: number;
-
   total: number;
-
 };
 
 export default function ProgressBar({
@@ -12,143 +9,112 @@ export default function ProgressBar({
 }: Props) {
 
   const percent =
+    (current / total) * 100;
 
-    Math.round(
-      (
-        current /
-        total
-      ) * 100
+  const remainingMinutes =
+    Math.ceil(
+      ((total - current) * 6) / 60
     );
 
   return (
 
-    <div className="mb-8">
+    <div className="text-center mb-4">
 
+  <h1
+  className="
+  text-xl
+  font-bold
+  text-gray-900
+  "
+>
+  あなたに合う企業を診断中
+</h1>
+
+    <div
+  className="
+  bg-white
+  text-gray-900
+  rounded-2xl
+  p-5
+  shadow
+  mb-8
+  "
+>
       <div
         className="
         flex
-
         justify-between
-
         mb-2
         "
       >
+        <span
+  className="
+  font-medium
+  text-gray-900
+  "
+>
+  価値観診断
+</span>
 
         <span
-          className="
-          text-sm
-
-          font-semibold
-
-          text-slate-700
-          "
-        >
-          診断進行中
-        </span>
-
-        <span
-          className="
-          text-sm
-
-          font-bold
-
-          text-indigo-600
-          "
-        >
-          {percent}%
-        </span>
+  className="
+  text-gray-700
+  "
+>
+  質問 {current} / {total}
+</span>
 
       </div>
 
       <div
         className="
-        h-4
-
-        bg-white/60
-
+        w-full
+        bg-gray-200
         rounded-full
-
-        overflow-hidden
-
-        shadow-inner
+        h-3
         "
       >
-
         <div
           className="
-          h-full
-
-          bg-gradient-to-r
-
-          from-blue-500
-          via-indigo-500
-          to-purple-500
-
+          h-3
           rounded-full
-
+          bg-gradient-to-r
+          from-blue-500
+          to-indigo-600
           transition-all
           duration-500
           "
           style={{
-            width:
-              `${percent}%`,
+            width: `${percent}%`,
           }}
         />
-
       </div>
 
       <div
         className="
+        flex
+        justify-between
         mt-2
-
-        text-center
-
         text-sm
-
-        font-medium
-
-        text-slate-600
+        text-gray-500
         "
       >
-        {current} / {total} 問
+
+        <span>
+          {Math.round(percent)}%
+        </span>
+
+        <span>
+          残り約
+          {remainingMinutes}
+          分
+        </span>
+
       </div>
 
     </div>
 
+    </div>
 
   );
-
 }
-
-<div
-  className="
-  mb-6
-
-  text-center
-  "
->
-
-  <div
-    className="
-    text-2xl
-
-    font-bold
-
-    text-slate-900
-    "
-  >
-    🎯 適性診断
-  </div>
-
-  <div
-    className="
-    mt-2
-
-    text-slate-600
-    "
-  >
-    あなたに合う企業を
-    見つけましょう
-  </div>
-
-</div>

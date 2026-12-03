@@ -160,7 +160,7 @@ export const axisQuestions = [
 
       {
         id: "E",
-        label: "日本＋世界",
+        label: "日本・世界両方",
         axis: { D: 1, G: 1 }
       },
 

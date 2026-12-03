@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ComponentProps } from "react";
 import { useRouter } from "next/navigation";
 
 import QuestionCard from "@/components/QuestionCard";
@@ -25,7 +25,7 @@ export default function DiagnosisPage() {
 
   const [current, setCurrent] =
     useState(0);
-
+  
   const [answers, setAnswers] =
     useState<string[]>([]);
 
@@ -122,38 +122,23 @@ export default function DiagnosisPage() {
     >
 
       <ProgressBar
-        current={
-          current + 1
-        }
-        total={
-          questions.length
-        }
-      />
+  current={current + 1}
+  total={questions.length}
+/>
 
       <QuestionCard
         question={
           question.question
         }
         options={
-          question.options
+          question.options as unknown as ComponentProps<
+            typeof QuestionCard
+          >["options"]
         }
         onSelect={
           handleSelect
         }
       />
-
-      <div
-        className="
-        mt-6
-        text-center
-        text-sm
-        text-gray-500
-        "
-      >
-        質問 {current + 1}
-        ／
-        {questions.length}
-      </div>
 
     </main>
 

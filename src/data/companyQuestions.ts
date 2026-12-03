@@ -308,6 +308,140 @@ export const companyQuestions = [
 },
 
 {
+    id: "Q14",
+    question: "海外勤務についてどう思う？",
+
+    options: [
+      {
+        id: "A",
+        label: "ぜひ挑戦したい",
+
+        companies: {
+          sumitomo_metal: 5,
+          tcs: 5
+        }
+      },
+
+      {
+        id: "B",
+        label: "機会があれば",
+
+        companies: {
+          orix: 3,
+          m3: 3
+        }
+      },
+
+      {
+        id: "C",
+        label: "国内中心",
+
+        companies: {
+          sompo: 3,
+          try: 3
+        }
+      }
+    ]
+  },
+
+  {
+    id: "Q15",
+    question: "将来なりたい姿は？",
+
+    options: [
+      {
+        id: "A",
+        label: "起業家",
+
+        companies: {
+          leverages: 5,
+          scoville: 5,
+          datax: 4
+        }
+      },
+
+      {
+        id: "B",
+        label: "経営者",
+
+        companies: {
+          orix: 5,
+          dym: 4
+        }
+      },
+
+      {
+        id: "C",
+        label: "専門家",
+
+        companies: {
+          grant: 5,
+          layers: 5
+        }
+      },
+
+      {
+        id: "D",
+        label: "教育者",
+
+        companies: {
+          try: 5
+        }
+      }
+    ]
+  },
+
+  {
+    id: "Q16",
+    question: "最も共感する価値観は？",
+
+    options: [
+      {
+        id: "A",
+        label: "社会を良くしたい",
+
+        companies: {
+          sms: 5,
+          sompo: 4,
+          try: 4
+        }
+      },
+
+      {
+        id: "B",
+        label: "圧倒的に成長したい",
+
+        companies: {
+          leverages: 5,
+          dym: 5,
+          scoville: 4
+        }
+      },
+
+      {
+        id: "C",
+        label: "世界で活躍したい",
+
+        companies: {
+          sumitomo_metal: 5,
+          tcs: 5
+        }
+      },
+
+      {
+        id: "D",
+        label: "専門性を極めたい",
+
+        companies: {
+          grant: 5,
+          layers: 5,
+          whi: 4
+        }
+      }
+    ]
+  },
+  
+{
   id: "Q17",
   question: "給与はどれくらい重視しますか？",
 
@@ -909,6 +1043,494 @@ export const companyQuestions = [
       profile: {}
     }
   ]
+},
+
+{
+  id: "challenge_1",
+
+  question:
+    "若いうちから難しい仕事や高い目標に挑戦したい",
+
+  options: [
+
+    {
+      id: "strongly_agree",
+      label: "とてもそう思う",
+
+      profile: {
+        challenge: 3,
+        growth: 2,
+      },
+    },
+
+    {
+      id: "agree",
+      label: "ややそう思う",
+
+      profile: {
+        challenge: 2,
+      },
+    },
+
+    {
+      id: "neutral",
+      label: "どちらでもない",
+
+      profile: {},
+    },
+
+    {
+      id: "disagree",
+      label: "あまりそう思わない",
+
+      profile: {
+        challenge: -1,
+      },
+    },
+
+    {
+      id: "strongly_disagree",
+      label: "そう思わない",
+
+      profile: {
+        challenge: -2,
+      },
+    },
+
+  ],
+},
+
+{
+  id: "teamwork_1",
+
+  question:
+    "個人の成果よりも、チームで成果を出すことにやりがいを感じる",
+
+  options: [
+    {
+      id: "strongly_agree",
+      label: "とてもそう思う",
+      profile: {
+        teamwork: 3,
+      },
+    },
+
+    {
+      id: "agree",
+      label: "ややそう思う",
+      profile: {
+        teamwork: 2,
+      },
+    },
+
+    {
+      id: "neutral",
+      label: "どちらでもない",
+      profile: {},
+    },
+
+    {
+      id: "disagree",
+      label: "あまりそう思わない",
+      profile: {
+        management: 1,
+      },
+    },
+
+    {
+      id: "strongly_disagree",
+      label: "まったくそう思わない",
+      profile: {
+        management: 2,
+      },
+    },
+  ],
+},
+
+{
+  id: "visibility_1",
+
+  question:
+    "自分が関わった商品やサービスを実際に見たい",
+
+  options: [
+    {
+      id: "strongly_agree",
+      label: "とてもそう思う",
+      profile: {
+        visibility: 3,
+        consumerImpact: 1,
+      },
+    },
+
+    {
+      id: "agree",
+      label: "ややそう思う",
+      profile: {
+        visibility: 2,
+      },
+    },
+
+    {
+      id: "neutral",
+      label: "どちらともいえない",
+      profile: {},
+    },
+
+    {
+      id: "disagree",
+      label: "あまりそう思わない",
+      profile: {
+        visibility: -1,
+      },
+    },
+
+    {
+      id: "strongly_disagree",
+      label: "まったくそう思わない",
+      profile: {
+        visibility: -2,
+      },
+    },
+  ],
+},
+
+{
+  id: "consumer_1",
+
+  question:
+    "企業向けより一般消費者向けサービスに関わりたい",
+
+  options: [
+    {
+      id: "strongly_agree",
+      label: "とてもそう思う",
+      profile: {
+        consumerImpact: 3,
+      },
+    },
+
+    {
+      id: "agree",
+      label: "ややそう思う",
+      profile: {
+        consumerImpact: 2,
+      },
+    },
+
+    {
+      id: "neutral",
+      label: "どちらともいえない",
+      profile: {},
+    },
+
+    {
+      id: "disagree",
+      label: "あまりそう思わない",
+      profile: {
+        consumerImpact: -1,
+      },
+    },
+
+    {
+      id: "strongly_disagree",
+      label: "まったくそう思わない",
+      profile: {
+        consumerImpact: -2,
+      },
+    },
+  ],
+},
+
+{
+  id: "startup_1",
+
+  question:
+    "将来的に新規事業の立ち上げや起業に挑戦したい",
+
+  options: [
+    {
+      id: "strongly_agree",
+      label: "とてもそう思う",
+      profile: {
+        entrepreneurship: 3,
+        challenge: 2,
+      },
+    },
+
+    {
+      id: "agree",
+      label: "ややそう思う",
+      profile: {
+        entrepreneurship: 2,
+      },
+    },
+
+    {
+      id: "neutral",
+      label: "どちらともいえない",
+      profile: {},
+    },
+
+    {
+      id: "disagree",
+      label: "あまりそう思わない",
+      profile: {
+        entrepreneurship: -1,
+      },
+    },
+
+    {
+      id: "strongly_disagree",
+      label: "まったくそう思わない",
+      profile: {
+        entrepreneurship: -2,
+      },
+    },
+  ],
+},
+
+{
+  id: "management_1",
+
+  question:
+    "将来的にはチームや事業を率いる立場になりたい",
+
+  options: [
+    {
+      id: "strongly_agree",
+      label: "とてもそう思う",
+      profile: {
+        management: 3,
+      },
+    },
+
+    {
+      id: "agree",
+      label: "ややそう思う",
+      profile: {
+        management: 2,
+      },
+    },
+
+    {
+      id: "neutral",
+      label: "どちらともいえない",
+      profile: {},
+    },
+
+    {
+      id: "disagree",
+      label: "あまりそう思わない",
+      profile: {
+        specialty: 1,
+      },
+    },
+
+    {
+      id: "strongly_disagree",
+      label: "まったくそう思わない",
+      profile: {
+        specialty: 2,
+      },
+    },
+  ],
+},
+
+{
+  id: "social_2",
+
+  question:
+    "社会や産業を支える仕事に魅力を感じる",
+
+  options: [
+    {
+      id: "strongly_agree",
+      label: "とてもそう思う",
+      profile: {
+        social: 3,
+      },
+    },
+
+    {
+      id: "agree",
+      label: "ややそう思う",
+      profile: {
+        social: 2,
+      },
+    },
+
+    {
+      id: "neutral",
+      label: "どちらともいえない",
+      profile: {},
+    },
+
+    {
+      id: "disagree",
+      label: "あまりそう思わない",
+      profile: {
+        social: -1,
+      },
+    },
+
+    {
+      id: "strongly_disagree",
+      label: "まったくそう思わない",
+      profile: {
+        social: -2,
+      },
+    },
+  ],
+},
+
+{
+  id: "growth_2",
+
+  question:
+    "安定した環境よりも成長できる環境を優先したい",
+
+  options: [
+    {
+      id: "strongly_agree",
+      label: "とてもそう思う",
+      profile: {
+        growth: 3,
+        challenge: 1,
+      },
+    },
+
+    {
+      id: "agree",
+      label: "ややそう思う",
+      profile: {
+        growth: 2,
+      },
+    },
+
+    {
+      id: "neutral",
+      label: "どちらともいえない",
+      profile: {},
+    },
+
+    {
+      id: "disagree",
+      label: "あまりそう思わない",
+      profile: {
+        welfare: 1,
+        workLifeBalance: 1,
+      },
+    },
+
+    {
+      id: "strongly_disagree",
+      label: "まったくそう思わない",
+      profile: {
+        welfare: 2,
+        workLifeBalance: 2,
+      },
+    },
+  ],
+},
+
+{
+  id: "visibility_2",
+
+  question:
+    "仕事の成果が形として残る方がやりがいを感じる",
+
+  options: [
+    {
+      id: "strongly_agree",
+      label: "とてもそう思う",
+      profile: {
+        visibility: 3,
+      },
+    },
+
+    {
+      id: "agree",
+      label: "ややそう思う",
+      profile: {
+        visibility: 2,
+      },
+    },
+
+    {
+      id: "neutral",
+      label: "どちらともいえない",
+      profile: {},
+    },
+
+    {
+      id: "disagree",
+      label: "あまりそう思わない",
+      profile: {
+        specialty: 1,
+      },
+    },
+
+    {
+      id: "strongly_disagree",
+      label: "まったくそう思わない",
+      profile: {
+        specialty: 2,
+        management: 1,
+      },
+    },
+  ],
+},
+
+{
+  id: "visibility_3",
+
+  question:
+    "新しいサービスを作るより、社会を支える製品や技術を生み出したい",
+
+  options: [
+    {
+      id: "strongly_agree",
+      label: "とてもそう思う",
+      profile: {
+        visibility: 2,
+        social: 2,
+        specialty: 2,
+      },
+    },
+
+    {
+      id: "agree",
+      label: "ややそう思う",
+      profile: {
+        visibility: 1,
+        social: 1,
+      },
+    },
+
+    {
+      id: "neutral",
+      label: "どちらともいえない",
+      profile: {},
+    },
+
+    {
+      id: "disagree",
+      label: "あまりそう思わない",
+      profile: {
+        entrepreneurship: 1,
+      },
+    },
+
+    {
+      id: "strongly_disagree",
+      label: "まったくそう思わない",
+      profile: {
+        entrepreneurship: 2,
+        consumerImpact: 2,
+      },
+    },
+  ],
 }
 
 ];

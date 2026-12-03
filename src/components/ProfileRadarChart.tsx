@@ -17,26 +17,34 @@ type Props = {
 
 const labels = {
 
-  salary: "高収入志向",
+  salary: "高収入",
 
-  growth: "成長志向",
+  growth: "成長",
 
-  global: "グローバル志向",
+  global: "グローバル",
 
-  welfare: "福利厚生重視",
+  welfare: "福利厚生",
 
-  social: "社会貢献志向",
+  social: "社会貢献",
 
-  specialty: "専門性志向",
+  specialty: "専門性",
 
-  entrepreneurship: "起業家志向",
+  entrepreneurship: "起業",
 
-  management: "経営志向",
+  management: "経営",
 
-  workLifeBalance:
-    "ワークライフバランス重視",
+  workLifeBalance: "WLB",
+
+  challenge: "挑戦",
+
+  teamwork: "チーム",
+
+  visibility: "価値創造",
+
+  consumerImpact: "BtoC",
 
 };
+
 
 export default function ProfileRadarChart({
   profile,

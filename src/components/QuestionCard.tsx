@@ -1,6 +1,7 @@
 type Option = {
   id: string;
   label: string;
+  profile?: Record<string, number>;
 };
 
 type Props = {

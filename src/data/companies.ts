@@ -4,122 +4,230 @@ from "@/types/company";
 export const companies: Company[] = [
   
   {
-    id: "sompo",
-    name: "損保ジャパン",
-    category: "保険",
-    catchCopy: "社会インフラを支えるリスクソリューション企業",
-    description: "保険を通じて人々の安心と安全を支える企業。",
-    strengths: [
-      "社会貢献",
-      "安定基盤",
-      "大規模事業"
-    ],
+  id: "rakuten",
+  name: "楽天グループ",
+  category: "IT・インターネット",
+
+  catchCopy:
+    "グローバルな挑戦で社会を変えるイノベーション企業",
+
+  description:
+    "70以上のサービスを展開する日本最大級のインターネット企業。若手から大きな挑戦ができる環境で、世界規模の事業創造に携われます。",
+
+  strengths: [
+    "グローバル環境",
+    "若手裁量",
+    "事業創造"
+  ],
    
   profile: {
+  salary: 4,
+  growth: 5,
+  global: 5,
+  welfare: 5,
+  social: 3,
+  specialty: 3,
 
-   salary: 4,
+  entrepreneurship: 4,
+  management: 4,
+  workLifeBalance: 4,
 
-   growth: 3,
-
-   global: 2,
-
-   welfare: 5,
-
-   social: 5,
-
-   specialty: 3,
-
-   entrepreneurship: 1,
-
-   management: 3,
-
-   workLifeBalance: 4
-
-  }
+  challenge: 5,
+  teamwork: 4,
+  visibility: 5,
+  consumerImpact: 5,
+}
 
 },
 
   {
-    id: "orix",
-    name: "オリックス",
-    category: "金融・投資",
-    catchCopy: "金融×事業×投資で未来を創る",
-    description: "多様な事業投資を行う総合金融グループ。",
-    strengths: [
-      "経営視点",
-      "事業投資",
-      "挑戦"
-    ],
+  id: "mhi",
+  name: "三菱重工",
+
+  category: "メーカー・インフラ",
+
+  catchCopy:
+    "技術の力で社会インフラを支える総合重工メーカー",
+
+  description:
+    "航空宇宙、防衛、発電、船舶など国家レベルのプロジェクトを手掛ける日本を代表するメーカー。",
+
+  strengths: [
+    "社会貢献",
+    "ものづくり",
+    "大規模プロジェクト"
+  ],
+
     profile: {
-
   salary: 5,
-
   growth: 4,
+  global: 4,
+  welfare: 5,
+  social: 5,
+  specialty: 5,
 
-  global: 3,
+  entrepreneurship: 1,
+  management: 2,
+  workLifeBalance: 4,
 
-  welfare: 4,
-
-  social: 2,
-
-  specialty: 3,
-
-  entrepreneurship: 4,
-
-  management: 5,
-
-  workLifeBalance: 3
-
+  challenge: 4,
+  teamwork: 5,
+  visibility: 5,
+  consumerImpact: 1,
 }
 
   },
 
   {
-    id: "sumitomo_metal",
-    name: "住友商事グローバルメタルズ",
-    category: "専門商社",
-    catchCopy: "世界の産業を支える鉄鋼流通",
-    description: "鉄鋼事業をグローバルに展開する専門商社。",
-    strengths: [
-      "グローバル",
-      "商社",
-      "事業開発"
-    ],
+  id: "deloitte",
+
+  name: "デロイトトーマツ",
+
+  category: "コンサルティング",
+
+  catchCopy:
+    "プロフェッショナルとして企業変革を支える",
+
+  description:
+    "経営企画・人事・IT・財務など高い専門性を身につけながら、日本最大級のプロフェッショナルグループを支えます。",
+
+  strengths: [
+    "専門性",
+    "経営視点",
+    "成長環境"
+  ],
     profile: {
-  salary: 4,
-  growth: 4,
+  salary: 5,
+  growth: 5,
   global: 5,
   welfare: 4,
-  social: 2,
-  specialty: 3,
-  entrepreneurship: 3,
+  social: 3,
+  specialty: 5,
+
+  entrepreneurship: 2,
   management: 4,
-  workLifeBalance: 3
+  workLifeBalance: 3,
+
+  challenge: 5,
+  teamwork: 4,
+  visibility: 2,
+  consumerImpact: 1,
 }
 
   },
 
   {
-    id: "daiwa_house",
-    name: "大和ハウス工業",
-    category: "建設",
-    catchCopy: "人・街・暮らしの価値を創る",
-    description: "住宅・建設・都市開発を行う総合建設企業。",
-    strengths: [
-      "社会基盤",
-      "まちづくり",
-      "安定"
-    ],
+  id: "sky",
+
+  name: "Sky",
+
+  category: "IT・ソフトウェア",
+
+  catchCopy:
+    "好働力で未来を創るソフトウェアメーカー",
+
+  description:
+    "自社商品と受託開発の両輪で成長を続ける独立系ソフトウェア企業。チームワークと働きやすさが魅力です。",
+
+  strengths: [
+    "チーム文化",
+    "技術力",
+    "働きやすさ"
+  ],
     profile: {
   salary: 4,
-  growth: 3,
+  growth: 4,
   global: 2,
-  welfare: 4,
-  social: 4,
-  specialty: 3,
+  welfare: 5,
+  social: 3,
+  specialty: 5,
+
   entrepreneurship: 2,
-  management: 3,
-  workLifeBalance: 4
+  management: 2,
+  workLifeBalance: 5,
+
+  challenge: 3,
+  teamwork: 5,
+  visibility: 3,
+  consumerImpact: 2,
+}
+
+  },
+
+  {
+  id: "unext",
+
+  name: "U-NEXT HOLDINGS",
+
+  category: "エンタメ・IT",
+
+  catchCopy:
+    "エンターテインメントとテクノロジーで未来を創る",
+
+  description:
+    "動画配信、音楽、通信、DX事業など幅広い領域を展開。新規事業と若手抜擢文化が特徴です。",
+
+  strengths: [
+    "新規事業",
+    "若手抜擢",
+    "BtoCサービス"
+  ],
+
+  profile: {
+  salary: 4,
+  growth: 5,
+  global: 3,
+  welfare: 4,
+  social: 2,
+  specialty: 3,
+
+  entrepreneurship: 5,
+  management: 5,
+  workLifeBalance: 5,
+
+  challenge: 5,
+  teamwork: 4,
+  visibility: 5,
+  consumerImpact: 5,
+}
+
+  },
+
+  {
+  id: "vortex",
+
+  name: "ボルテックス",
+
+  category: "不動産・金融",
+
+  catchCopy:
+    "経営者の未来を創る不動産コンサルティング企業",
+
+  description:
+    "区分所有オフィスという独自モデルで企業成長を支援。若手から経営者と向き合い高い成長を目指せます。",
+
+  strengths: [
+    "経営者営業",
+    "圧倒的成長",
+    "課題解決"
+  ],
+
+  profile: {
+  salary: 5,
+  growth: 5,
+  global: 1,
+  welfare: 3,
+  social: 3,
+  specialty: 3,
+
+  entrepreneurship: 5,
+  management: 5,
+  workLifeBalance: 2,
+
+  challenge: 5,
+  teamwork: 4,
+  visibility: 4,
+  consumerImpact: 2,
 }
 
   },
@@ -136,25 +244,21 @@ export const companies: Company[] = [
       "裁量権"
     ],
     profile: {
-
-  salary: 4,
-
+  salary: 5,
   growth: 5,
-
   global: 2,
-
   welfare: 3,
-
-  social: 2,
-
+  social: 4,
   specialty: 3,
 
   entrepreneurship: 5,
+  management: 5,
+  workLifeBalance: 2,
 
-  management: 4,
-
-  workLifeBalance: 2
-
+  challenge: 5,
+  teamwork: 4,
+  visibility: 4,
+  consumerImpact: 4,
 }
 
   },
@@ -171,15 +275,21 @@ export const companies: Company[] = [
       "挑戦"
     ],
     profile: {
-  salary: 4,
+  salary: 3,
   growth: 5,
-  global: 3,
+  global: 2,
   welfare: 2,
-  social: 1,
-  specialty: 5,
+  social: 2,
+  specialty: 3,
+
   entrepreneurship: 5,
-  management: 3,
-  workLifeBalance: 2
+  management: 5,
+  workLifeBalance: 2,
+
+  challenge: 5,
+  teamwork: 3,
+  visibility: 3,
+  consumerImpact: 3,
 }
 
   },
@@ -196,75 +306,21 @@ export const companies: Company[] = [
       "挑戦"
     ],
     profile: {
-  salary: 4,
-  growth: 4,
+  salary: 5,
+  growth: 5,
   global: 1,
-  welfare: 3,
+  welfare: 2,
   social: 2,
   specialty: 3,
+
   entrepreneurship: 4,
-  management: 3,
-  workLifeBalance: 2
-}
-
-  },
-
-  {
-    id: "layers",
-    name: "レイヤーズ・コンサルティング",
-    category: "コンサル",
-    catchCopy: "日本発の経営コンサルティング",
-    description: "経営課題を解決するコンサルティング企業。",
-    strengths: [
-      "分析",
-      "課題解決",
-      "経営"
-    ],
-    profile: {
-  salary: 4,
-  growth: 4,
-  global: 2,
-  welfare: 4,
-  social: 2,
-  specialty: 5,
-  entrepreneurship: 2,
   management: 4,
-  workLifeBalance: 3
-}
+  workLifeBalance: 1,
 
-  },
-
-  {
-    id: "dym",
-    name: "DYM",
-    category: "人材",
-    catchCopy: "世界一を目指すベンチャー企業",
-    description: "人材・医療・Web事業を展開。",
-    strengths: [
-      "成長",
-      "営業",
-      "挑戦"
-    ],
-    profile: {
-
-  salary: 5,
-
-  growth: 5,
-
-  global: 2,
-
-  welfare: 2,
-
-  social: 1,
-
-  specialty: 2,
-
-  entrepreneurship: 5,
-
-  management: 4,
-
-  workLifeBalance: 2
-
+  challenge: 5,
+  teamwork: 4,
+  visibility: 5,
+  consumerImpact: 4,
 }
 
   },
@@ -285,11 +341,17 @@ export const companies: Company[] = [
   growth: 4,
   global: 2,
   welfare: 5,
-  social: 2,
+  social: 3,
   specialty: 5,
-  entrepreneurship: 1,
-  management: 2,
-  workLifeBalance: 4
+
+  entrepreneurship: 2,
+  management: 3,
+  workLifeBalance: 5,
+
+  challenge: 3,
+  teamwork: 5,
+  visibility: 3,
+  consumerImpact: 2,
 }
 
   },
@@ -307,14 +369,20 @@ export const companies: Company[] = [
     ],
     profile: {
   salary: 3,
-  growth: 4,
+  growth: 5,
   global: 1,
   welfare: 3,
-  social: 3,
-  specialty: 3,
-  entrepreneurship: 3,
-  management: 3,
-  workLifeBalance: 3
+  social: 4,
+  specialty: 2,
+
+  entrepreneurship: 4,
+  management: 4,
+  workLifeBalance: 2,
+
+  challenge: 4,
+  teamwork: 4,
+  visibility: 3,
+  consumerImpact: 3,
 }
 
   },
@@ -332,66 +400,60 @@ export const companies: Company[] = [
     ],
     profile: {
   salary: 3,
-  growth: 3,
+  growth: 4,
   global: 1,
   welfare: 4,
   social: 5,
   specialty: 3,
-  entrepreneurship: 1,
-  management: 3,
-  workLifeBalance: 4
-}
 
-  },
-
-  {
-    id: "kusuri",
-    name: "クスリのアオキ",
-    category: "小売",
-    catchCopy: "地域を支える生活インフラ",
-    description: "ドラッグストア事業を展開。",
-    strengths: [
-      "地域貢献",
-      "店舗運営",
-      "安定"
-    ],
-    profile: {
-  salary: 3,
-  growth: 3,
-  global: 1,
-  welfare: 4,
-  social: 4,
-  specialty: 2,
-  entrepreneurship: 1,
-  management: 3,
-  workLifeBalance: 4
-}
-
-  },
-
-  {
-    id: "grant",
-    name: "Grant",
-    category: "ITコンサル",
-    catchCopy: "変革を支えるコンサルティング",
-    description: "ITと経営を支援する企業。",
-    strengths: [
-      "コンサル",
-      "分析",
-      "課題解決"
-    ],
-    profile: {
-  salary: 4,
-  growth: 4,
-  global: 2,
-  welfare: 5,
-  social: 2,
-  specialty: 5,
   entrepreneurship: 2,
   management: 3,
-  workLifeBalance: 5
+  workLifeBalance: 4,
+
+  challenge: 3,
+  teamwork: 5,
+  visibility: 5,
+  consumerImpact: 5,
 }
 
+  },
+
+  {
+  id: "denso",
+
+  name: "デンソー",
+
+  category: "メーカー・自動車部品",
+
+  catchCopy:
+    "世界トップクラスの技術でモビリティの未来を創る",
+
+  description:
+    "世界有数の自動車部品メーカーとして、モビリティ・環境・自動運転などの最先端技術開発を推進。グローバルに活躍しながら社会課題の解決に挑戦できます。",
+
+  strengths: [
+    "技術力",
+    "グローバル環境",
+    "ものづくり"
+  ],
+
+    profile: {
+  salary: 5,
+  growth: 4,
+  global: 5,
+  welfare: 5,
+  social: 4,
+  specialty: 5,
+
+  entrepreneurship: 1,
+  management: 2,
+  workLifeBalance: 5,
+
+  challenge: 4,
+  teamwork: 5,
+  visibility: 5,
+  consumerImpact: 2,
+}
   },
 
   {
@@ -406,40 +468,21 @@ export const companies: Company[] = [
       "データ"
     ],
     profile: {
-  salary: 4,
+  salary: 5,
   growth: 5,
   global: 2,
   welfare: 2,
-  social: 1,
-  specialty: 4,
-  entrepreneurship: 5,
-  management: 3,
-  workLifeBalance: 2
-}
-
-  },
-
-  {
-    id: "tcs",
-    name: "日本TCS",
-    category: "ITサービス",
-    catchCopy: "世界規模のITソリューション",
-    description: "グローバルなITサービス企業。",
-    strengths: [
-      "グローバル",
-      "IT",
-      "大規模案件"
-    ],
-    profile: {
-  salary: 4,
-  growth: 3,
-  global: 5,
-  welfare: 4,
   social: 2,
-  specialty: 5,
-  entrepreneurship: 1,
-  management: 3,
-  workLifeBalance: 4
+  specialty: 4,
+
+  entrepreneurship: 5,
+  management: 5,
+  workLifeBalance: 1,
+
+  challenge: 5,
+  teamwork: 3,
+  visibility: 3,
+  consumerImpact: 2,
 }
 
   },
@@ -456,15 +499,21 @@ export const companies: Company[] = [
       "成長"
     ],
     profile: {
-  salary: 3,
+  salary: 4,
   growth: 4,
   global: 2,
   welfare: 4,
   social: 5,
-  specialty: 3,
-  entrepreneurship: 2,
-  management: 3,
-  workLifeBalance: 3
+  specialty: 4,
+
+  entrepreneurship: 3,
+  management: 4,
+  workLifeBalance: 4,
+
+  challenge: 4,
+  teamwork: 4,
+  visibility: 4,
+  consumerImpact: 4,
 }
 
   },
@@ -481,15 +530,21 @@ export const companies: Company[] = [
       "成長"
     ],
     profile: {
-  salary: 3,
-  growth: 4,
+  salary: 4,
+  growth: 5,
   global: 1,
-  welfare: 3,
+  welfare: 2,
   social: 3,
   specialty: 3,
-  entrepreneurship: 3,
-  management: 3,
-  workLifeBalance: 3
+
+  entrepreneurship: 5,
+  management: 5,
+  workLifeBalance: 2,
+
+  challenge: 5,
+  teamwork: 4,
+  visibility: 5,
+  consumerImpact: 5,
 }
 
   },
@@ -506,17 +561,63 @@ export const companies: Company[] = [
       "成長"
     ],
     profile: {
-  salary: 3,
+  salary: 4,
   growth: 4,
-  global: 1,
+  global: 2,
   welfare: 3,
   social: 4,
-  specialty: 2,
-  entrepreneurship: 3,
+  specialty: 3,
+
+  entrepreneurship: 4,
   management: 3,
-  workLifeBalance: 3
+  workLifeBalance: 3,
+
+  challenge: 4,
+  teamwork: 4,
+  visibility: 5,
+  consumerImpact: 5,
 }
 
+  },
+
+{
+  id: "eightbit",
+
+  name: "エイトビット",
+
+  category: "IT・人材",
+
+  catchCopy:
+    "IT教育と人材支援で未来のプロフェッショナルを育てる",
+
+  description:
+    "IT教育・人材支援を軸に急成長を続けるベンチャー企業。未経験からでも挑戦できる環境と、圧倒的な成長機会が魅力です。",
+
+  strengths: [
+    "若手裁量",
+    "成長環境",
+    "IT人材育成"
+  ],
+profile: {
+
+  salary: 4,
+  growth: 5,
+  global: 2,
+
+  welfare: 4,
+  social: 4,
+  specialty: 4,
+
+  entrepreneurship: 5,
+  management: 4,
+  workLifeBalance: 3,
+
+  challenge: 5,
+  teamwork: 5,
+  visibility: 3,
+  consumerImpact: 3,
+
+}
   },
 
   {
@@ -531,28 +632,23 @@ export const companies: Company[] = [
       "テクノロジー"
     ],
     profile: {
-
   salary: 5,
-
   growth: 5,
-
-  global: 3,
-
+  global: 4,
   welfare: 4,
   social: 4,
-
   specialty: 5,
 
-  entrepreneurship: 4,
+  entrepreneurship: 3,
+  management: 3,
+  workLifeBalance: 4,
 
-  management: 4,
-
-  workLifeBalance: 3
-
+  challenge: 5,
+  teamwork: 3,
+  visibility: 4,
+  consumerImpact: 3,
 },
 
 }
 
 ];
-
-

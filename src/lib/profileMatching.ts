@@ -23,6 +23,14 @@ export const PROFILE_KEYS = [
 
   "workLifeBalance",
 
+  "challenge",
+
+  "teamwork",
+
+  "visibility",
+
+  "consumerImpact",
+
 ] as const;
 
 export const PROFILE_LABELS = {
@@ -46,6 +54,18 @@ export const PROFILE_LABELS = {
   workLifeBalance:
     "ワークライフバランス重視",
 
+  challenge:
+    "挑戦志向",
+
+  teamwork:
+    "チーム志向",
+
+  visibility:
+    "目に見える価値志向",
+
+  consumerImpact:
+    "消費者貢献志向",
+
 } as const;
 
 export const emptyProfile: Profile = {
@@ -67,6 +87,14 @@ export const emptyProfile: Profile = {
   management: 0,
 
   workLifeBalance: 0,
+
+  challenge: 0,
+
+teamwork: 0,
+
+visibility: 0,
+
+consumerImpact: 0,
 
 };
 
