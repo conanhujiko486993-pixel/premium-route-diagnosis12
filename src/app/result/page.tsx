@@ -342,6 +342,33 @@ if (savedNickname) {
               {topCompanies[0].company.name}
             </div>
 
+<a
+  href={topCompanies[0].company.url}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="
+    inline-block
+    mt-6
+
+    px-6
+    py-3
+
+    rounded-xl
+
+    bg-white
+    text-orange-600
+
+    font-bold
+
+    shadow-lg
+
+    hover:bg-orange-50
+    transition
+  "
+>
+  🌐 企業ホームページを見る
+</a>
+
             <div
               className="
               mt-3
@@ -394,13 +421,6 @@ if (savedNickname) {
             gap-3
             "
           >
-
-generateReasonText(
-  userProfile,
-  topCompanies[0].company.profile,
-  topCompanies[0].company.name
-)
-
             {userProfile &&
 
               generateReason(

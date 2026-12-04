@@ -2,11 +2,19 @@ import { Profile } from "./profile";
 
 export type Company = {
   id: string;
+
   name: string;
+
   category: string;
+
+  url: string;
+
   catchCopy: string;
+
   description: string;
+
   strengths: string[];
+
   profile: Profile;
 };
 

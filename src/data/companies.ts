@@ -7,6 +7,7 @@ export const companies: Company[] = [
   id: "rakuten",
   name: "楽天グループ",
   category: "IT・インターネット",
+  url: "https://corp.rakuten.co.jp/",
 
   catchCopy:
     "グローバルな挑戦で社会を変えるイノベーション企業",
@@ -45,7 +46,7 @@ export const companies: Company[] = [
   name: "三菱重工",
 
   category: "メーカー・インフラ",
-
+url: "https://www.mhi.com/jp/",
   catchCopy:
     "技術の力で社会インフラを支える総合重工メーカー",
 
@@ -84,6 +85,7 @@ export const companies: Company[] = [
   name: "デロイトトーマツ",
 
   category: "コンサルティング",
+url: "https://www2.deloitte.com/jp/ja.html",
 
   catchCopy:
     "プロフェッショナルとして企業変革を支える",
@@ -122,7 +124,7 @@ export const companies: Company[] = [
   name: "Sky",
 
   category: "IT・ソフトウェア",
-
+url: "https://www.skygroup.jp/",
   catchCopy:
     "好働力で未来を創るソフトウェアメーカー",
 
@@ -160,7 +162,7 @@ export const companies: Company[] = [
   name: "U-NEXT HOLDINGS",
 
   category: "エンタメ・IT",
-
+url: "https://unext-hd.co.jp/",
   catchCopy:
     "エンターテインメントとテクノロジーで未来を創る",
 
@@ -199,7 +201,7 @@ export const companies: Company[] = [
   name: "ボルテックス",
 
   category: "不動産・金融",
-
+url: "https://www.vortex-net.com/",
   catchCopy:
     "経営者の未来を創る不動産コンサルティング企業",
 
@@ -236,6 +238,7 @@ export const companies: Company[] = [
     id: "leverages",
     name: "レバレジーズ",
     category: "人材・IT",
+    url: "https://leverages.jp/",
     catchCopy: "急成長を続けるメガベンチャー",
     description: "人材・IT・医療領域で事業を展開。",
     strengths: [
@@ -267,6 +270,7 @@ export const companies: Company[] = [
     id: "scoville",
     name: "Scoville",
     category: "AI",
+    url: "https://scoville.jp/",
     catchCopy: "日本発の技術で世界へ挑戦",
     description: "AI・テクノロジー領域で事業を展開。",
     strengths: [
@@ -298,6 +302,7 @@ export const companies: Company[] = [
     id: "oha",
     name: "オープンハウス・アーキテクト",
     category: "建設",
+    url: "https://oha.openhouse-group.com/",
     catchCopy: "住宅業界に革新を",
     description: "住まいを通じて価値提供を行う企業。",
     strengths: [
@@ -329,6 +334,7 @@ export const companies: Company[] = [
     id: "whi",
     name: "Works Human Intelligence",
     category: "HRTech",
+    url: "https://www.works-hi.co.jp/",
     catchCopy: "人事DXのリーディングカンパニー",
     description: "人事システムの開発・提供を行う企業。",
     strengths: [
@@ -360,6 +366,7 @@ export const companies: Company[] = [
     id: "fullsapo",
     name: "フルサポ",
     category: "経営支援",
+    url: "https://fullsupo.co.jp/",
     catchCopy: "挑戦する企業を支援する",
     description: "企業成長を支援するサービスを展開。",
     strengths: [
@@ -391,6 +398,7 @@ export const companies: Company[] = [
     id: "try",
     name: "トライグループ",
     category: "教育",
+    url: "https://www.trygroup.co.jp/",
     catchCopy: "教育で人の可能性を広げる",
     description: "教育サービスを提供する企業。",
     strengths: [
@@ -424,7 +432,7 @@ export const companies: Company[] = [
   name: "デンソー",
 
   category: "メーカー・自動車部品",
-
+url: "https://www.denso.com/jp/ja/",
   catchCopy:
     "世界トップクラスの技術でモビリティの未来を創る",
 
@@ -460,6 +468,7 @@ export const companies: Company[] = [
     id: "datax",
     name: "データX",
     category: "SaaS",
+    url: "https://data-x.co.jp/",
     catchCopy: "データで企業変革を実現",
     description: "データ活用を支援するSaaS企業。",
     strengths: [
@@ -491,6 +500,7 @@ export const companies: Company[] = [
     id: "sms",
     name: "エス・エム・エス",
     category: "医療・介護",
+    url: "https://www.bm-sms.co.jp/",
     catchCopy: "高齢社会の課題解決に挑む",
     description: "医療・介護市場向けサービスを展開。",
     strengths: [
@@ -522,6 +532,7 @@ export const companies: Company[] = [
     id: "architex",
     name: "アーキテックス",
     category: "住宅",
+    url: "https://architex.jp/",
     catchCopy: "住まいの価値を創造する",
     description: "住宅・不動産領域の事業を展開。",
     strengths: [
@@ -553,6 +564,7 @@ export const companies: Company[] = [
     id: "second_retailing",
     name: "セカンドリテイリング",
     category: "リユース",
+    url: "https://secondretailing.co.jp/",
     catchCopy: "循環型社会の実現を目指す",
     description: "リユース事業を展開する企業。",
     strengths: [
@@ -587,6 +599,7 @@ export const companies: Company[] = [
 
   category: "IT・人材",
 
+  url: "https://eightbit.co.jp/",
   catchCopy:
     "IT教育と人材支援で未来のプロフェッショナルを育てる",
 
@@ -624,6 +637,7 @@ profile: {
     id: "m3",
     name: "エムスリー",
     category: "医療DX",
+    url: "https://corporate.m3.com/",
     catchCopy: "テクノロジーで医療を変える",
     description: "医療とITを融合したサービスを展開。",
     strengths: [

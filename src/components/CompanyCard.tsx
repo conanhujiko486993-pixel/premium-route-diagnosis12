@@ -1,4 +1,4 @@
-import Link from "next/link";
+// import Link from "next/link";
 
 import { Company } from "@/types/company";
 
@@ -16,10 +16,7 @@ export default function CompanyCard({
 
   return (
 
-    <Link
-      href={`/company/${company.id}`}
-      className="block mb-6"
-    >
+  <div className="block mb-6">
 
       <div
         className="
@@ -258,7 +255,6 @@ export default function CompanyCard({
 
               {reason.map(
                 (item) => (
-
                   <li
                     key={item}
                     className="
@@ -268,11 +264,30 @@ export default function CompanyCard({
                   >
                     ✅ {item}
                   </li>
-
                 )
               )}
 
             </ul>
+
+            <a
+              href={company.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
+                inline-block
+                mt-6
+                px-5
+                py-3
+                rounded-xl
+                bg-blue-600
+                text-white
+                font-semibold
+                hover:bg-blue-700
+                transition
+              "
+            >
+              企業ホームページを見る →
+            </a>
 
           </div>
 
@@ -280,7 +295,8 @@ export default function CompanyCard({
 
       </div>
 
-    </Link>
+    </div>
+
 
   );
 

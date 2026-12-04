@@ -98,6 +98,23 @@ export default async function CompanyPage({
             企業概要
           </h2>
 
+<a
+  href={company.url}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="
+    inline-flex
+    mt-6
+    px-5
+    py-3
+    bg-blue-600
+    text-white
+    rounded-xl
+  "
+>
+  公式サイトを見る
+</a>
+
           <p>
             {company.description}
           </p>
