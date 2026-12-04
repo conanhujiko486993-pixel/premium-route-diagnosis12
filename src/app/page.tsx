@@ -1,7 +1,42 @@
-import Link from "next/link";
+"use client";
+
+import { useState } from "react";
+import { useRouter } from "next/navigation";
 
 export default function Home() {
+
+  const router = useRouter();
+
+  const [nickname, setNickname] =
+    useState("");
+
+  function handleStart() {
+
+  if (!nickname.trim()) {
+
+    alert(
+      "ニックネームを入力してください"
+    );
+
+    return;
+  }
+
+  localStorage.setItem(
+    "nickname",
+    nickname
+  );
+
+  sessionStorage.removeItem(
+    "resultSaved"
+  );
+
+  router.push(
+    "/diagnosis"
+  );
+}
+
   return (
+
     <main
       className="
       min-h-screen
@@ -11,6 +46,7 @@ export default function Home() {
       justify-center
       "
     >
+
       <div
         className="
         max-w-4xl
@@ -18,6 +54,7 @@ export default function Home() {
         px-6
         "
       >
+
         <div
           className="
           inline-block
@@ -30,56 +67,88 @@ export default function Home() {
           "
         >
           プレミアルート企業診断
-          あなたに最適な企業がわかる
-          16タイプ診断 × 20社マッチング
         </div>
 
         <h1
-  className="
-  text-5xl
-  md:text-7xl
-
-  font-black
-
-  text-slate-900
-
-  leading-tight
-  "
->
-  あなたに合う企業を
-  見つけよう
-</h1>
+          className="
+          text-5xl
+          md:text-7xl
+          font-black
+          text-slate-900
+          leading-tight
+          "
+        >
+          あなたに合う企業を
+          見つけよう
+        </h1>
 
         <p
-  className="
-  mt-6
-
-  text-xl
-
-  text-slate-600
-  "
->
-
+          className="
+          mt-6
+          text-xl
+          text-slate-600
+          "
+        >
           16タイプ診断と
           20社マッチングで
           最適な企業をレコメンド
         </p>
 
-        <Link
-          href="/diagnosis"
+        <div
           className="
-          inline-block
-          px-8
-          py-4
-          bg-blue-600
-          text-white
-          rounded-xl
-          font-bold
+          mt-10
+          max-w-md
+          mx-auto
           "
         >
-          診断を開始する
-        </Link>
+
+          <input
+            type="text"
+            placeholder="ニックネーム"
+            value={nickname}
+            onChange={(e) =>
+              setNickname(
+                e.target.value
+              )
+            }
+            className="
+              w-full
+              px-4
+              py-3
+              rounded-xl
+              border
+              border-slate-300
+              text-slate-900
+              mb-4
+            "
+          />
+
+          <button
+  onClick={handleStart}
+  disabled={!nickname.trim()}
+  className={`
+    w-full
+    px-8
+    py-4
+    rounded-xl
+    font-bold
+    transition
+
+    ${
+      nickname.trim()
+        ? "bg-blue-600 hover:bg-blue-700 text-white"
+        : "bg-gray-300 text-gray-500 cursor-not-allowed"
+    }
+  `}
+>
+  診断を開始する
+</button>
+
+        </div>
+
       </div>
+
     </main>
+
   );
 }

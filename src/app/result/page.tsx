@@ -29,6 +29,9 @@ export default function ResultPage() {
   const [type, setType] =
     useState("");
 
+    const [nickname, setNickname] =
+  useState("ゲスト");
+
   const [
     userProfile,
     setUserProfile,
@@ -51,55 +54,157 @@ export default function ResultPage() {
 
   useEffect(() => {
 
-    const storedType =
-      localStorage.getItem(
-        "type"
-      );
-
-    if (storedType) {
-      setType(storedType);
-    }
-
-    const storedAnswers =
-      localStorage.getItem(
-        "companyAnswers"
-      );
-
-    if (!storedAnswers) {
-      return;
-    }
-
-    const answers =
-      JSON.parse(
-        storedAnswers
-      );
-
-    const calculatedProfile =
-      createUserProfile(
-        answers,
-        companyQuestions
-      );
-
-    setUserProfile(
-      calculatedProfile
+  const storedType =
+    localStorage.getItem(
+      "type"
     );
 
-    const ranking =
-      rankCompaniesByProfile(
-        calculatedProfile,
-        companies
-      );
+  if (storedType) {
+    setType(storedType);
+  }
 
-    const result =
-      convertToMatchRate(
-        ranking
-      );
+  const savedNickname =
+  localStorage.getItem(
+    "nickname"
+  );
 
-    setTopCompanies(
-      result
+if (savedNickname) {
+  setNickname(savedNickname);
+}
+
+  const storedAnswers =
+    localStorage.getItem(
+      "companyAnswers"
     );
 
-  }, []);
+  if (!storedAnswers) {
+    return;
+  }
+
+  const answers =
+    JSON.parse(
+      storedAnswers
+    );
+
+  const calculatedProfile =
+    createUserProfile(
+      answers,
+      companyQuestions
+    );
+
+  setUserProfile(
+    calculatedProfile
+  );
+
+  const ranking =
+    rankCompaniesByProfile(
+      calculatedProfile,
+      companies
+    );
+
+  const result =
+    convertToMatchRate(
+      ranking
+    );
+
+  setTopCompanies(
+    result
+  );
+
+  const alreadySaved =
+    sessionStorage.getItem(
+      "resultSaved"
+    );
+
+  if (
+    !alreadySaved &&
+    result.length >= 3
+  ) {
+
+    const nickname =
+      localStorage.getItem(
+        "nickname"
+      ) || "";
+
+    fetch(
+      "/api/save-result",
+      {
+        method: "POST",
+
+        headers: {
+          "Content-Type":
+            "application/json",
+        },
+
+        body: JSON.stringify({
+
+          nickname,
+
+          type:
+            storedType || "",
+
+          salary:
+            calculatedProfile.salary,
+
+          growth:
+            calculatedProfile.growth,
+
+          global:
+            calculatedProfile.global,
+
+          welfare:
+            calculatedProfile.welfare,
+
+          social:
+            calculatedProfile.social,
+
+          specialty:
+            calculatedProfile.specialty,
+
+          entrepreneurship:
+            calculatedProfile.entrepreneurship,
+
+          management:
+            calculatedProfile.management,
+
+          workLifeBalance:
+            calculatedProfile.workLifeBalance,
+
+          challenge:
+            calculatedProfile.challenge,
+
+          teamwork:
+            calculatedProfile.teamwork,
+
+          visibility:
+            calculatedProfile.visibility,
+
+          consumerImpact:
+            calculatedProfile.consumerImpact,
+
+          result1:
+            result[0]?.company.name ||
+            "",
+
+          result2:
+            result[1]?.company.name ||
+            "",
+
+          result3:
+            result[2]?.company.name ||
+            "",
+
+        }),
+      }
+    );
+
+    sessionStorage.setItem(
+      "resultSaved",
+      "true"
+    );
+  }
+
+}, []);
 
   if (!type) {
 

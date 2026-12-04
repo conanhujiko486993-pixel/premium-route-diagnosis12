@@ -308,41 +308,62 @@ export const companyQuestions = [
 },
 
 {
-    id: "Q14",
-    question: "海外勤務についてどう思う？",
+  id: "Q14",
 
-    options: [
-      {
-        id: "A",
-        label: "ぜひ挑戦したい",
+  question:
+    "海外勤務についてどう思う？",
 
-        companies: {
-          sumitomo_metal: 5,
-          tcs: 5
-        }
+  options: [
+
+    {
+      id: "A",
+      label: "ぜひ挑戦したい",
+
+      companies: {
+        sumitomo_metal: 5,
+        tcs: 5,
       },
+    },
 
-      {
-        id: "B",
-        label: "機会があれば",
+    {
+      id: "B",
+      label: "できれば挑戦したい",
 
-        companies: {
-          orix: 3,
-          m3: 3
-        }
+      companies: {
+        sumitomo_metal: 3,
+        tcs: 3,
+        orix: 2,
       },
+    },
 
-      {
-        id: "C",
-        label: "国内中心",
+    {
+      id: "C",
+      label: "機会があれば",
 
-        companies: {
-          sompo: 3,
-          try: 3
-        }
-      }
-    ]
-  },
+      companies: {
+        orix: 3,
+        m3: 3,
+      },
+    },
+
+    {
+      id: "D",
+      label: "国内中心が良い",
+
+      companies: {
+        sompo: 3,
+        try: 3,
+      },
+    },
+
+    {
+      id: "X",
+      label: "🤔 わからない",
+
+      profile: {},
+    },
+  ],
+},
 
   {
     id: "Q15",
@@ -387,7 +408,12 @@ export const companyQuestions = [
         companies: {
           try: 5
         }
-      }
+      },
+      {
+      id: "X",
+      label: "🤔 わからない",
+      profile: {}
+    }
     ]
   },
 
@@ -437,7 +463,12 @@ export const companyQuestions = [
           layers: 5,
           whi: 4
         }
-      }
+      },
+      {
+      id: "X",
+      label: "🤔 わからない",
+      profile: {}
+    }
     ]
   },
   
