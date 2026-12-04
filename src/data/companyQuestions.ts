@@ -310,167 +310,143 @@ export const companyQuestions = [
 {
   id: "Q14",
 
-  question:
-    "海外勤務についてどう思う？",
+  question: "海外勤務についてどう思う？",
 
   options: [
-
     {
       id: "A",
       label: "ぜひ挑戦したい",
-
-      companies: {
-        sumitomo_metal: 5,
-        tcs: 5,
+      profile: {
+        global: 3,
+        challenge: 1,
       },
     },
 
     {
       id: "B",
       label: "できれば挑戦したい",
-
-      companies: {
-        sumitomo_metal: 3,
-        tcs: 3,
-        orix: 2,
+      profile: {
+        global: 2,
       },
     },
 
     {
       id: "C",
       label: "機会があれば",
-
-      companies: {
-        orix: 3,
-        m3: 3,
+      profile: {
+        global: 1,
       },
     },
 
     {
       id: "D",
       label: "国内中心が良い",
-
-      companies: {
-        sompo: 3,
-        try: 3,
+      profile: {
+        workLifeBalance: 1,
       },
     },
 
     {
       id: "X",
       label: "🤔 わからない",
-
       profile: {},
     },
   ],
 },
 
   {
-    id: "Q15",
-    question: "将来なりたい姿は？",
+  id: "Q15",
 
-    options: [
-      {
-        id: "A",
-        label: "起業家",
+  question: "将来なりたい姿は？",
 
-        companies: {
-          leverages: 5,
-          scoville: 5,
-          datax: 4
-        }
+  options: [
+    {
+      id: "A",
+      label: "起業家",
+      profile: {
+        entrepreneurship: 3,
+        challenge: 2,
       },
+    },
 
-      {
-        id: "B",
-        label: "経営者",
-
-        companies: {
-          orix: 5,
-          dym: 4
-        }
+    {
+      id: "B",
+      label: "経営者",
+      profile: {
+        management: 3,
       },
+    },
 
-      {
-        id: "C",
-        label: "専門家",
-
-        companies: {
-          grant: 5,
-          layers: 5
-        }
+    {
+      id: "C",
+      label: "専門家",
+      profile: {
+        specialty: 3,
       },
+    },
 
-      {
-        id: "D",
-        label: "教育者",
-
-        companies: {
-          try: 5
-        }
+    {
+      id: "D",
+      label: "教育者",
+      profile: {
+        social: 3,
       },
-      {
+    },
+
+    {
       id: "X",
       label: "🤔 わからない",
-      profile: {}
-    }
-    ]
-  },
+      profile: {},
+    },
+  ],
+},
 
   {
-    id: "Q16",
-    question: "最も共感する価値観は？",
+  id: "Q16",
 
-    options: [
-      {
-        id: "A",
-        label: "社会を良くしたい",
+  question: "最も共感する価値観は？",
 
-        companies: {
-          sms: 5,
-          sompo: 4,
-          try: 4
-        }
+  options: [
+    {
+      id: "A",
+      label: "社会を良くしたい",
+      profile: {
+        social: 3,
       },
+    },
 
-      {
-        id: "B",
-        label: "圧倒的に成長したい",
-
-        companies: {
-          leverages: 5,
-          dym: 5,
-          scoville: 4
-        }
+    {
+      id: "B",
+      label: "圧倒的に成長したい",
+      profile: {
+        growth: 3,
+        challenge: 2,
       },
+    },
 
-      {
-        id: "C",
-        label: "世界で活躍したい",
-
-        companies: {
-          sumitomo_metal: 5,
-          tcs: 5
-        }
+    {
+      id: "C",
+      label: "世界で活躍したい",
+      profile: {
+        global: 3,
       },
+    },
 
-      {
-        id: "D",
-        label: "専門性を極めたい",
-
-        companies: {
-          grant: 5,
-          layers: 5,
-          whi: 4
-        }
+    {
+      id: "D",
+      label: "専門性を極めたい",
+      profile: {
+        specialty: 3,
       },
-      {
+    },
+
+    {
       id: "X",
       label: "🤔 わからない",
-      profile: {}
-    }
-    ]
-  },
+      profile: {},
+    },
+  ],
+},
   
 {
   id: "Q17",
