@@ -15,7 +15,7 @@ export default function StartPage() {
     if (!nickname.trim()) {
 
       alert(
-        "ニックネームを入力してください"
+        "名前（ニックネーム）を入力してください"
       );
 
       return;
@@ -89,7 +89,7 @@ export default function StartPage() {
           text-slate-700
           "
         >
-          ニックネーム
+          名前（ニックネーム）
         </label>
 
         <input

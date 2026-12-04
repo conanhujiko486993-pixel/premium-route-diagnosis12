@@ -15,7 +15,7 @@ export default function Home() {
   if (!nickname.trim()) {
 
     alert(
-      "ニックネームを入力してください"
+      "名前（ニックネーム）を入力してください"
     );
 
     return;
@@ -104,7 +104,7 @@ export default function Home() {
 
           <input
             type="text"
-            placeholder="ニックネーム"
+            placeholder="名前（ニックネーム）"
             value={nickname}
             onChange={(e) =>
               setNickname(
